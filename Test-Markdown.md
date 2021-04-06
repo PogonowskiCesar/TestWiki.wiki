@@ -67,6 +67,11 @@ Podemos incluir tablas:
 |NegCur|***Texto texto texto***|
 
 
+### Imágenes
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/250px-Markdown-mark.svg.png)
+
+
 <!--- Esto es un comentario. Mínimo 3 guiones. Alineación :--- :---: ---: --->
 
 
