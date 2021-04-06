@@ -56,6 +56,8 @@ Podemos incluir tablas:
 |Jueves|Backend|
 |Viernes|Frontend|
 
+<!--- Esto es un comentario. Mínimo 3 guiones. Alineación :--- :---: ---: --->
+
 ### Formatos básicos
 
 |Estilo|Resultado|
@@ -71,8 +73,8 @@ Podemos incluir tablas:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/250px-Markdown-mark.svg.png)
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/250px-Markdown-mark.svg.png" width="30%" height="30%">
 
-<!--- Esto es un comentario. Mínimo 3 guiones. Alineación :--- :---: ---: --->
 
 
 
