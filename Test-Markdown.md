@@ -44,6 +44,32 @@ git commit -m "text"
 Un comando muy utilizado es: ``npm install``. Lo usaremos a menudo.
 
 
+### Tablas
+
+Podemos incluir tablas:
+
+| Día | Examen |
+|---|---|
+|Lunes|ECMA|
+|Martes|Redes|
+|Miércoles|BBDD|
+|Jueves|Backend|
+|Viernes|Frontend|
+
+### Formatos básicos
+
+|Estilo|Resultado|
+|---|:---|
+|Negrita|**Texto**|
+|Cursiva|*Texto*|
+|Tachado|~~Texto~~|
+|CurNeg|**Texto _texto_ texto**|
+|NegCur|***Texto texto texto***|
+
+
+<!--- Esto es un comentario. Mínimo 3 guiones. Alineación :--- :---: ---: --->
+
+
 
 
 [md]:<https://es.wikipedia.org/wiki/Markdown>
